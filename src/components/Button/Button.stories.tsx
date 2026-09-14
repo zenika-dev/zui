@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { LikeOutlined } from "@ant-design/icons";
+import { ThumbsUp } from "lucide-react";
 import { Button } from "./Button";
 
 
@@ -48,7 +48,7 @@ export const Icon: Story = {
   args: {
     children: "Button",
     variant: "primary",
-    icon: <LikeOutlined />
+    icon: <ThumbsUp />
   },
 };
 
@@ -56,7 +56,7 @@ export const IconPlacementStart: Story = {
   args: {
     children: "Button",
     variant: "primary",
-    icon: <LikeOutlined />,
+    icon: <ThumbsUp />,
     iconPlacement: "start",
   },
 };
@@ -64,7 +64,7 @@ export const IconPlacementEnd: Story = {
   args: {
     children: "Button",
     variant: "primary",
-    icon: <LikeOutlined />,
+    icon: <ThumbsUp />,
     iconPlacement: "end",
   },
 };

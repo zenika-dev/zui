@@ -1,5 +1,5 @@
-import { ReactNode, MouseEventHandler, CSSProperties } from "react";
-import { Button as AntdButton, ButtonProps as AntdButtonProps, ConfigProvider, theme, ThemeConfig } from 'antd';
+import { ReactNode, MouseEventHandler } from "react";
+import { Button as ChakraButton } from "@chakra-ui/react";
 
 export interface ButtonProps {
   children: ReactNode;
@@ -8,7 +8,7 @@ export interface ButtonProps {
   disabled?: boolean;
   loading?: boolean;
   icon?: ReactNode;
-  iconPlacement?: AntdButtonProps["iconPlacement"]
+  iconPlacement?: "start" | "end";
   htmlType?: "button" | "submit" | "reset";
   round?: boolean;
   onClick?: MouseEventHandler<HTMLElement>;
@@ -16,19 +16,21 @@ export interface ButtonProps {
 
 const variantMap: Record<
   NonNullable<ButtonProps["variant"]>,
-  "primary" | "default" | "link"
+  "solid" | "outline" | "plain"
 > = {
-  primary: "primary",
-  secondary: "default",
-  link: "link",
+  primary: "solid",
+  secondary: "outline",
+  link: "plain",
 };
 
-const xlButtonTheme: ThemeConfig = {
-  components: {
-    Button: {
-      paddingInlineLG: 128,
-    }
-  }
+const sizeMap: Record<
+  NonNullable<ButtonProps["size"]>,
+  "sm" | "md" | "lg" | "xlarge"
+> = {
+  small: "sm",
+  middle: "md",
+  large: "lg",
+  xlarge: "xlarge",
 };
 
 export function Button({
@@ -39,27 +41,24 @@ export function Button({
   loading,
   htmlType = "button",
   icon,
-  iconPlacement,
+  iconPlacement = "start",
   round,
   onClick,
 }: ButtonProps) {
-  const isSizeXL = size === "xlarge";
-  const sizeValue = isSizeXL ? "large" : size;
   return (
-    <ConfigProvider theme={isSizeXL ? xlButtonTheme : undefined}>
-      <AntdButton
-        type={variantMap[variant]}
-        size={sizeValue}
-        disabled={disabled}
-        loading={loading}
-        htmlType={htmlType}
-        icon={icon}
-        iconPlacement={iconPlacement}
-        onClick={onClick}
-        shape={round ? "round" : "default"}
-      >
-        {children}
-      </AntdButton>
-    </ConfigProvider>
+    <ChakraButton
+      colorPalette="primary"
+      variant={variantMap[variant]}
+      size={sizeMap[size]}
+      shape={round ? "round" : "default"}
+      disabled={disabled}
+      loading={loading}
+      type={htmlType}
+      onClick={onClick}
+    >
+      {iconPlacement === "start" && icon}
+      {children}
+      {iconPlacement === "end" && icon}
+    </ChakraButton>
   );
 }

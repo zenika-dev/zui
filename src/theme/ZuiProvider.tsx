@@ -1,11 +1,11 @@
 import React from "react";
-import { ConfigProvider } from "antd";
-import { zuiTheme } from "./zuiTheme";
+import { ChakraProvider } from "@chakra-ui/react";
+import { system } from "./system";
 
 interface ZuiProviderProps {
   children: React.ReactNode;
 }
 
 export function ZuiProvider({ children }: ZuiProviderProps) {
-  return <ConfigProvider theme={zuiTheme}>{children}</ConfigProvider>;
+  return <ChakraProvider value={system}>{children}</ChakraProvider>;
 }

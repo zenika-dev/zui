@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { Alert } from "./Alert";
-import { FacebookOutlined } from "@ant-design/icons";
+import { Sparkles } from "lucide-react";
 import { Button } from "../Button";
 
 const meta: Meta<typeof Alert> = {
@@ -50,7 +50,7 @@ export const Error: Story = {
 export const CustomIcon: Story = {
   args: {
     title: "This is an alert with a custom icon.",
-    customIcon: <FacebookOutlined />,
+    customIcon: <Sparkles />,
   },
 };
 
@@ -77,7 +77,7 @@ export const WithAction: Story = {
     banner: true,
     closable: true,
     description: "This is a more detailed description of the alert content.",
-    customIcon: <FacebookOutlined />,
+    customIcon: <Sparkles />,
     action: <Button onClick={() => alert("action clicked")}>Check Posts</Button>
   },
 };

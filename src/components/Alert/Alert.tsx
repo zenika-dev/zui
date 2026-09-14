@@ -1,8 +1,6 @@
-/** @jsxImportSource @emotion/react */
 import { ReactNode } from "react";
-import { Alert as AntdAlert, AlertProps as AntdAlertProps, ConfigProvider, theme, ThemeConfig, Button as AntdBtn } from "antd";
-import { CheckCircleOutlined, CloseCircleOutlined, CloseOutlined, ExclamationCircleOutlined, InfoCircleOutlined } from "@ant-design/icons";
-import { neutral } from "../../tokens";
+import { Alert as ChakraAlert, CloseButton, Flex } from "@chakra-ui/react";
+import { Info, CheckCircle2, TriangleAlert, XCircle } from "lucide-react";
 
 export interface AlertProps {
   title: ReactNode;
@@ -16,39 +14,24 @@ export interface AlertProps {
   action?: ReactNode;
 }
 
-const iconMap: Record<
+const statusMap: Record<
   NonNullable<AlertProps["type"]>,
-  ReactNode
-> = {
-  info: <InfoCircleOutlined color="blue5" />,
-  success: <CheckCircleOutlined color="green3"/>,
-  warning: <ExclamationCircleOutlined color="orange3"/>,
-  error: <CloseCircleOutlined color="red5"/>,
-  general: undefined,
-};
-
-const typeMap: Record<
-  NonNullable<AlertProps["type"]>,
-  "info" | "success" | "warning" | "error"
+  "info" | "success" | "warning" | "error" | "general"
 > = {
   info: "info",
   success: "success",
   warning: "warning",
   error: "error",
-  general: "info",
-};
-const generalAlertTheme: ThemeConfig = {
-  components: {
-    Alert: {
-      colorInfoBg: neutral[50],
-    }
-  }
+  general: "general",
 };
 
-const closeIcon: ReactNode = (
-  <AntdBtn shape="circle" icon={<CloseOutlined />} size="small" />
-);
-
+const iconMap: Record<NonNullable<AlertProps["type"]>, ReactNode> = {
+  info: <Info />,
+  success: <CheckCircle2 />,
+  warning: <TriangleAlert />,
+  error: <XCircle />,
+  general: undefined,
+};
 
 export function Alert({
   title,
@@ -61,31 +44,29 @@ export function Alert({
   banner,
   action,
 }: AlertProps) {
-  const closableProps: AntdAlertProps["closable"] = closable ? 
-    { 
-      closeIcon, 
-      onClose, 'aria-label': 'close' 
-    } : undefined;
-  const alertIcon = customIcon ? customIcon : type ? iconMap[type] : undefined;
-  const alertType = type ? typeMap[type] : undefined;
+  const status = type ? statusMap[type] : "info";
+  const alertIcon = customIcon ?? (type ? iconMap[type] : undefined);
 
   return (
-    <ConfigProvider theme={type === "general" ? generalAlertTheme : undefined}>
-      <AntdAlert
-        title={title}
-        type={alertType}
-        description={description}
-        icon={alertIcon}
-        closable={closableProps}
-        showIcon={showIcon}
-        banner={banner}
-        styles={{
-          title: {
-            fontWeight: 600,
-          },
-        }}
-        action={action}
-      />
-    </ConfigProvider>
+    <ChakraAlert.Root status={status} variant="subtle" banner={banner}>
+      {showIcon && (
+        <ChakraAlert.Indicator>{alertIcon}</ChakraAlert.Indicator>
+      )}
+      <ChakraAlert.Content>
+        <ChakraAlert.Title>{title}</ChakraAlert.Title>
+        {description && (
+          <ChakraAlert.Description>{description}</ChakraAlert.Description>
+        )}
+      </ChakraAlert.Content>
+      {action && <Flex align="center">{action}</Flex>}
+      {closable && (
+        <CloseButton
+          size="sm"
+          aria-label="close"
+          onClick={onClose}
+          pos="relative"
+        />
+      )}
+    </ChakraAlert.Root>
   );
 }

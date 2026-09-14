@@ -1,25 +1,24 @@
 export const typography = {
-  fontFamily: "'Montserrat', system-ui, sans-serif",
-  fontSize: {
-    xs: 12,
-    sm: 14,
-    md: 16,
-    lg: 18,
-    xl: 20,
-    "2xl": 24,
-    "3xl": 30,
+  fontFamily: {
+    heading: "'Nunito', system-ui, sans-serif",
+    body: "'Open Sans', system-ui, sans-serif",
   },
-  lineHeight: {
-    xs: "16px",
-    sm: "20px",
-    md: "24px",
-    lg: "28px",
-    xl: "30px",
-    "2xl": "32px",
-    "3xl": "38px",
+  heading: {
+    hero: { fontSize: 48, lineHeight: 56 },
+    xl: { fontSize: 40, lineHeight: 48 },
+    lg: { fontSize: 32, lineHeight: 40 },
+    md: { fontSize: 28, lineHeight: 36 },
+    sm: { fontSize: 24, lineHeight: 32 },
+    xs: { fontSize: 20, lineHeight: 24 },
   },
+  body: {
+    lg: { fontSize: 20, lineHeight: 28 },
+    md: { fontSize: 16, lineHeight: 24 },
+    sm: { fontSize: 14, lineHeight: 20 },
+    xs: { fontSize: 12, lineHeight: 16 },
+  },
+  caption: { fontSize: 10, lineHeight: 14 },
   fontWeight: {
-    light: 300,
     regular: 400,
     semibold: 600,
     bold: 700,

@@ -1,5 +1,5 @@
 import { ReactNode } from "react";
-import { Checkbox as AntdCheckbox, CheckboxChangeEvent } from "antd";
+import { Checkbox as ChakraCheckbox } from "@chakra-ui/react";
 
 export interface CheckboxProps {
   children?: ReactNode;
@@ -18,19 +18,19 @@ export function Checkbox({
   disabled,
   indeterminate,
 }: CheckboxProps) {
-  const handleChange = (e: CheckboxChangeEvent) => {
-    onChange?.(e.target.checked);
-  };
-
   return (
-    <AntdCheckbox
-      checked={checked}
+    <ChakraCheckbox.Root
+      colorPalette="primary"
+      checked={indeterminate ? "indeterminate" : checked}
       defaultChecked={defaultChecked}
-      onChange={onChange ? handleChange : undefined}
+      onCheckedChange={
+        onChange ? (details) => onChange(details.checked === true) : undefined
+      }
       disabled={disabled}
-      indeterminate={indeterminate}
     >
-      {children}
-    </AntdCheckbox>
+      <ChakraCheckbox.HiddenInput />
+      <ChakraCheckbox.Control />
+      {children && <ChakraCheckbox.Label>{children}</ChakraCheckbox.Label>}
+    </ChakraCheckbox.Root>
   );
 }
