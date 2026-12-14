@@ -1,0 +1,15 @@
+{
+  "$note": "Figma icons are Heroicons v2 (outline: 24px, 1.5 stroke; Large=32px, Micro=16px). Install @heroicons/react and import from '@heroicons/react/24/outline' (Solid: /24/solid, Micro: /16/solid). Verified by comparing exported SVG paths. Only crown-vip and exit-sign are custom (SVGs in this folder, color set to currentColor). Figma default stroke color is #101010 (grey/950).",
+  "figmaName -> heroicons name (only where different)": {
+    "trucks": "truck",
+    "light-blub": "light-bulb",
+    "namecard": "identification",
+    "links": "link",
+    "square-plus": "squares-plus",
+    "paper-plane": "paper-airplane",
+    "crown-vip": "CUSTOM -> crown-vip.svg (filled)",
+    "exit-sign": "CUSTOM -> exit-sign.svg"
+  },
+  "same name in heroicons": ["hand-thumb-up","chart-pie","lock-closed","chevron-down","hashtag","ellipsis-vertical","arrows-pointing-in","chevron-left","cog-8-tooth","no-symbol","arrows-pointing-out","chevron-right","heart","user","cake","chevron-up","home-modern","user-circle","at-symbol","plus-circle","bell","bars-4","chart-bar","x-circle","share","chat-bubble-left-right","minus-circle","circle-stack","bell-alert","eye","ticket","x-mark","information-circle","eye-slash","trash","gift","check-circle","user-group","gift-top","calendar-days","check-badge","building-storefront","question-mark-circle","folder-open","presentation-chart-line","wallet","magnifying-glass","receipt-refund","megaphone","backspace","cog","pencil","trophy","bookmark-square","exclamation-circle","exclamation-triangle","star","table-cells","cube","server","rectangle-group"],
+  "highlight variants": "Each Figma icon has Highlight=True / Highlighted=1|2 variants (decorative colored backgrounds) - see screenshots/icon-shapes.png for the 'Icon Shapes' container (circle/square, sizes xxs..xxl, 9 colors)."
+}

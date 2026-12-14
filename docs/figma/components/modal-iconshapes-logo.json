@@ -1,0 +1,25 @@
+{
+  "$note": "Modal and Icon Shapes are bound to variables from an EXTERNAL Flowbite library (names like gray/700, primary/600, white) - not this file's collections. Values below are the resolved hex.",
+  "Modal": {
+    "$figma": { "id": "548:1622" },
+    "props": { "Type": ["Info", "Pop-up", "With forms", "Crypto wallet"], "Size": ["SM", "Default", "LG", "XL"], "Dark mode": ["False", "True"], "Device": ["Desktop", "Mobile"] },
+    "widths": { "SM": 416, "Default": 640, "LG": 864, "XL": 1248, "Mobile": 350 },
+    "radius": 8,
+    "bg": { "light": "#ffffff", "dark": "#374151 (Flowbite gray/700)" },
+    "anatomy": { "Info / Crypto wallet": "Header, Separator, Body, Separator, Footer", "Pop-up": "Header, Body, Footer (no separators)", "With forms": "Header, Body" },
+    "visual": "see screenshots/modal.png"
+  },
+  "Icon Shapes (icon container)": {
+    "$figma": { "id": "60:146" },
+    "sizes": { "xxs": { "box": 18, "icon": 14 }, "xs": { "box": 24, "icon": 18 }, "default": { "box": 32, "icon": 20 }, "lg": { "box": 48, "icon": 32 }, "xl": { "box": 64, "icon": 48 }, "xxl": { "box": 96, "icon": 64 } },
+    "radius": { "Circle": "50%", "Square": 8 },
+    "bg (light)": { "Blue": "#e1effe (icon #1c64f2)", "Green": "#def7ec", "Red": "#fde8e8", "Yellow": "#fdf6b2", "Purple": "#edebfe", "Teal": "#d5f5f6", "Gray": "#f3f4f6", "Dark": "#111928", "White": "#ffffff" }
+  },
+  "Logo/Zenika": {
+    "$figma": { "id": "54:1670" },
+    "files": { "logos/zenika-logo.svg": "Size=Default, Mode=Default, Text=True (158x48)", "logos/zenika-mark.svg": "Size=Default, Mode=Default, Text=False (48x48)" },
+    "sizes (with text / mark only)": { "xs": "78x24 / 24", "sm": "105x32 / 32", "Default": "158x48 / 48", "lg": "314x96 / 96", "xl": "418x128 / 128" },
+    "modes": ["Default (full colour, black wordmark #020203)", "Light", "Dark"],
+    "mark gradient": "linear left->right #FB1626 -> #BB0D5A (similar to paint style Brand-Gradient/Maroon #ee2238 -> #bf1d67)"
+  }
+}

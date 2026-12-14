@@ -1,0 +1,113 @@
+{
+  "$note": "Every component set / standalone component in the Figma file, by page. props: VARIANT -> options; others -> TYPE=default. Node ids let you find them in Figma (read-only) later. Empty pages: Popovers, Speed Dial, Stepper, Indicator.",
+  "Alerts": [{ "id": "670:2093", "name": "Alert", "n": 5, "props": { "Show Title": "BOOLEAN=true", "State": ["warning", "error", "success", "info", "general"] } }],
+  "Accordions": [
+    { "id": "308:17895", "name": "Component 10", "n": 5, "props": { "Dropdown": ["Close", "Open"], "State": ["3", "2", "1", "Default", "4"] } },
+    { "id": "308:17975", "name": "Component 14", "n": 6, "props": { "State": ["SubItem", "SubSelect", "Default", "Selected"], "Icon": ["Arrow", "None", "Non"] } },
+    { "id": "1089:10031", "name": "reward.category", "n": 2, "props": { "Accordion": ["Collapse", "Expand"] } },
+    { "id": "69:5348", "name": "heroicons-solid/chevron-down" }, { "id": "1376:929", "name": "Tag Input/Tag/6" }, { "id": "1376:840", "name": "Tag Input/Tag/Close" }
+  ],
+  "Breadcrumb": [
+    { "id": "67:538", "name": "Link", "n": 12, "props": { "↫ Icon": "BOOLEAN=true", "↬ Icon": "BOOLEAN=true", "Text Content": "TEXT=Home", "Icon": ["true", "false"], "Current": ["true", "false"], "Dropdown": ["true", "False"], "Text": ["true", "false"] } },
+    { "id": "67:581", "name": "Breadcrumb", "n": 4, "props": { "Count": ["2", "3", "4", "4+"] }, "desc": "A breadcrumb displays the current location within a hierarchy. It allows going back to states higher up in the hierarchy." },
+    { "id": "67:579", "name": "Components/Separator" }
+  ],
+  "Buttons": [{ "id": "434:5113", "name": "Button", "n": 288, "props": { "Text": "BOOLEAN=true", "Type": ["Primary", "Secondary"], "Size": ["L", "M", "S", "XL"], "State": ["Default", "Disabled", "Focused", "Hover"], "Pill": ["False", "True"], "Icon": ["Left", "None", "Only", "Right"], "Hyperlink": ["False", "True"] } }],
+  "Charts": [{ "id": "70:7397", "name": "Charts", "n": 14, "props": { "Type": ["Area chart", "2 series column", "Radial chart", "4 series radial", "Horizontal", "Line chart", "Pie chart"], "Dark mode": ["False", "True"] } }],
+  "Chat Bubbles": [
+    { "id": "70:8403", "name": "Chat bubble", "n": 32, "props": { "Type": ["Text", "Audio", "File", "Calendar"], "Header & Footer": ["Inside chat container", "Outside chat container"], "Dark Mode": ["False", "True"], "Position": ["Left", "Right"] } },
+    { "id": "70:9178", "name": "Default", "n": 16, "props": { "Type": ["Text", "Audio", "File", "Calendar"], "Dark Mode": ["False", "True"], "Position": ["Left", "Right"] } }
+  ],
+  "Cards": [
+    { "id": "699:3908", "name": "Card-Head", "n": 20, "props": { "Size": ["medium", "small"], "Title": ["false", "true"], "Extra": ["false", "true"], "Tabs": ["none", "tabs-top", "card tab"] } },
+    { "id": "916:1074", "name": "merchantcard.status", "n": 2, "props": { "Status": ["Active", "Inactive"] } },
+    { "id": "916:1116", "name": "card.merchant", "n": 2, "props": { "Image": "BOOLEAN=true", "Outlet.Desc": "TEXT=Greatest Sportswear", "Outlet.Title": "TEXT=Adidas", "Status.bar": "BOOLEAN=true", "Header": "BOOLEAN=true", "State": ["Hover", "Default"] } },
+    { "id": "700:961", "name": "card.perform", "n": 5, "props": { "Hint Text": "TEXT=due on 10 oct 2025", "Show body": "BOOLEAN=true", "View more": "TEXT=see more", "👁️ View more": "BOOLEAN=true", "Title": "TEXT=Self Evaluation", "👁️ Hint Text": "BOOLEAN=true", "Size": ["1:4", "1:5", "expand", "1:6", "4:3"] } },
+    { "id": "788:22103", "name": "card.head", "n": 2, "props": { "Show Button": "BOOLEAN=false", "↬ Show Button": "INSTANCE_SWAP", "↪ Icon": "INSTANCE_SWAP", "Show Links": "BOOLEAN=true", "Links": "TEXT=see more", "Show Icon": "BOOLEAN=true", "State": ["Title", "Tab"] } },
+    { "id": "321:639", "name": "card.portal", "n": 2, "props": { "Text": "TEXT=Performance\n System", "Show Icons": "INSTANCE_SWAP", "Size": ["Large", "Small"] } },
+    { "id": "727:4248", "name": "calendar.status", "n": 7, "props": { "State": ["Default", "Expired", "Goal", "Evaluation", "Goal Final", "Evaluation Final", "Hover"] } },
+    { "id": "727:4233", "name": "card.date", "n": 5, "props": { "Indicator": ["True", "False"], "State": ["Selected", "Hover", "Default"] } },
+    { "id": "1004:514", "name": "Toggle", "n": 4, "props": { "Status": ["Active", "Inactive"], "Size": ["small", "default"] } },
+    { "id": "1004:530", "name": "status.toggle", "n": 4, "props": { "State": ["Active", "Inactive"], "Mode": ["Horizontal", "Vertical"] } },
+    { "id": "1089:2963", "name": "reward.balance", "n": 3, "props": { "level": ["1", "2", "3"] } },
+    { "id": "1074:5618", "name": "reward.balanceheader" }, { "id": "1074:5619", "name": "reward.balancecontent" }
+  ],
+  "Carousel": [
+    { "id": "70:21376", "name": "Slick", "n": 3, "props": { "State": ["inactive", "hover", "active"] } },
+    { "id": "70:21315", "name": "Carousel/Slick-Dots-Right" }, { "id": "70:21329", "name": "Carousel/Slick-Dots-Left" }, { "id": "70:21343", "name": "Carousel/Slick-Dots-Bottom" }, { "id": "70:21357", "name": "Carousel/Slick-Dots-Top" }, { "id": "70:21371", "name": "Carousel-Misc/Slick-Dots" }
+  ],
+  "Checkbox": [{ "id": "308:18039", "name": "Checkbox-Input", "n": 6, "props": { "Checked": ["true", "false"], "Indeterminate": ["false", "true"], "Disabled": ["false", "true"], "Hovering": ["true", "false"] } }],
+  "Date Picker": [
+    { "id": "70:10556", "name": "Date-Picker", "n": 12, "props": { "Size": ["small", "medium", "large"], "Filled": ["false", "true"], "Ranged": ["true", "false"] }, "desc": "To select or input a date." },
+    { "id": "70:10635", "name": "Picker-Dropdown", "n": 5, "props": { "Type": ["date", "date-range", "datetime", "month", "year"] } }
+  ],
+  "Dropdown": [
+    { "id": "70:22430", "name": "Dropdown-Menu", "n": 78, "props": { "Arrow": ["no arrow", "top left", "top center", "top right", "bottom left", "bottom center", "bottom right"], "Items": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"] } },
+    { "id": "70:23404", "name": "Components/Dropdown/Menu-Item", "n": 29, "props": { "Menu Title": "TEXT=Menu item", "Icon": ["true", "false"], "Arrow": ["true", "false"], "Hover": ["true", "false"], "Selected": ["true", "false"], "Danger": ["true", "false"], "Disabled": ["true", "false"], "Checkable": ["true", "false"], "↳ Checked": ["true", "false"], "MultiSelect": ["true", "false"] } },
+    { "id": "70:23504", "name": "Dropdown-Trigger", "n": 18, "props": { "Size": ["large", "medium", "small"], "Tooltip": ["true", "false"], "Icon": ["true", "false"], "Disabled": ["true", "false"] } },
+    { "id": "70:23619", "name": "Dropdown-Trigger (colored)", "n": 2, "props": { "Colored": ["on", "off"] } },
+    { "id": "601:9026", "name": "Dropdown-Trigger (colored, copy)", "n": 2, "props": { "Colored": ["on", "off"] } },
+    { "id": "601:9103", "name": "Component 1", "n": 2, "props": { "State": ["chevron-down", "chevron-up"] } }
+  ],
+  "Error": [
+    { "id": "217:5088", "name": "Result", "n": 28, "props": { "Status": ["success", "error", "info", "warning", "403", "404", "500"], "Subtitle": ["false", "true"], "Extra": ["true", "false"] }, "desc": "Used to feed back the results of a series of operational tasks." },
+    { "id": "308:21178", "name": "No Result", "n": 3, "props": { "Image": ["NothingFound"], "Text": ["False", "True"], "Description": ["Middle", "Right"] } }
+  ],
+  "Forms": [
+    { "id": "442:2140", "name": "Input Field", "n": 18, "props": { "<- Icon": "BOOLEAN=true", "<- 🪄 Icon": "INSTANCE_SWAP", "Label": "TEXT=label", "Input Text": "BOOLEAN=true", "🪄 Input Text": "TEXT=input text", "-> Icon": "BOOLEAN=true", "-> 🪄 Icon": "INSTANCE_SWAP", "Hint": "BOOLEAN=true", "✎ Hint": "TEXT=hint text", "Show label": "BOOLEAN=true", "head.label": "TEXT=label", "Show.headlabel": "BOOLEAN=true", "＊ Asterisk": "BOOLEAN=true", "State": ["Default", "Selected", "Error", "Success", "Disabled"], "Type": ["Primary", "Secondary"], "Size": ["Default", "Large", "Small"] } },
+    { "id": "571:7190", "name": "Tag Input", "n": 7, "props": { "✎ Hint": "TEXT=hint text", "Hint": "BOOLEAN=true", "tag-label": "TEXT=label", "Show.headlabel": "BOOLEAN=true", "-> Icon": "BOOLEAN=true", "-> 🪄 Icon": "INSTANCE_SWAP", "🏷️ Tag": "BOOLEAN=true", "head.label": "TEXT=label", "🏷️ tag-text": "BOOLEAN=true", "⌝ Icon": "BOOLEAN=true", "Type": ["Tag"], "Label": ["1", "2", "3", "4", "5", "6", "Close"] } },
+    { "id": "572:9227", "name": "Toggle Input", "n": 18, "props": { "Show label": "BOOLEAN=true", "Label text": "TEXT=Write label text here", "Show helper": "BOOLEAN=true", "Helper text": "TEXT=Some helper text here", "State": ["Initial", "Disabled", "Active"], "Dark Version": ["False", "True"], "Size": ["LG", "SM", "Default"] } },
+    { "id": "996:286", "name": "Image Input", "n": 3, "props": { "Show hint text": "BOOLEAN=true", "Header": "BOOLEAN=true", "Show pencil": "BOOLEAN=true", "Hint Text": "TEXT=hint text", "Show Title": "BOOLEAN=true", "Body Content": "TEXT=content", "Size": ["default", "1:1", "4:3"] } }
+  ],
+  "Input": [{ "id": "654:3221", "name": "Search", "n": 2, "props": { "Show text": "BOOLEAN=true", "Show Icon": "BOOLEAN=true", "Size": ["small", "medium"] } }],
+  "Modals": [
+    { "id": "548:1622", "name": "Modal", "n": 20, "props": { "Type": ["Info", "Pop-up", "With forms", "Crypto wallet"], "Size": ["SM", "Default", "LG", "XL"], "Dark mode": ["False", "True"], "Device": ["Desktop", "Mobile"] } },
+    { "id": "308:18086", "name": "hyperlink", "n": 2, "props": { "Property 1": ["default", "hover"] } },
+    { "id": "308:17867", "name": "Recognition-Add", "n": 2 }, { "id": "308:17877", "name": "Recognition-Points", "n": 2 }, { "id": "308:17886", "name": "Recognition-Hashtag", "n": 2 },
+    { "id": "308:21168", "name": "Search (modal)", "n": 2, "props": { "Text": ["False", "True"] } },
+    { "id": "665:3327", "name": "confirmation-modal" }, { "id": "600:6990", "name": "points-modal" }, { "id": "665:2217", "name": "email.pop-modal" }, { "id": "665:1458", "name": "Mailbox/Icon/Imagery" }
+  ],
+  "Navigation Bar": [{ "id": "585:1788", "name": "Navigation", "n": 7, "props": { "> Icon": "BOOLEAN=true", "﹤ Icon": "BOOLEAN=true", "show text": "BOOLEAN=true", "↬ Icon": "INSTANCE_SWAP", "↫ Icon": "INSTANCE_SWAP", "Mode": ["Vertical", "Horizontal", "N/A"], "State": ["Select", "Sub", "Default", "Disabled", "Select 2"] } }],
+  "Paginations": [
+    { "id": "639:28388", "name": "Pagination", "n": 8, "props": { "Options": "BOOLEAN=true", "Size": ["medium", "small"], "Total-text": ["true", "false"], "State": ["normal", "disabled"] }, "desc": "A long list can be divided into several pages using Pagination, and only one page will be loaded at a time." },
+    { "id": "639:28499", "name": "Components/Pagination-Item", "n": 10, "props": { "Size": ["medium", "small"], "Active": ["true", "false"], "Hovered": ["true", "false"], "State": ["normal", "disabled"] } },
+    { "id": "639:28520", "name": "Components/Pagination-Item-Ellipsis", "n": 12, "props": { "Size": ["medium", "small"], "Direction": ["next", "prev"], "State": ["normal", "hover", "disabled"] } },
+    { "id": "639:28545", "name": "Components/Pagination-Next", "n": 6, "props": { "Size": ["medium", "small"], "State": ["normal", "disabled"], "Hovered": ["true", "false"] } },
+    { "id": "639:28558", "name": "Components/Pagination-Prev", "n": 6, "props": { "Size": ["medium", "small"], "State": ["normal", "disabled"], "Hovered": ["true", "false"] } },
+    { "id": "639:28351", "name": ".Advanced(Legacy)" }, { "id": "639:28371", "name": ".Basic(Legacy)" }, { "id": "639:28379", "name": ".Mini(Legacy)" }
+  ],
+  "Progress Bars": [
+    { "id": "2004:26", "name": "Progress Bar", "n": 12, "props": { "Size": ["sm", "md", "lg"], "Value": ["25", "50", "75", "100"] } },
+    { "id": "2004:35", "name": "Progress Bar / Color", "n": 4, "props": { "Color": ["Default", "Success", "Warning", "Error"] } }
+  ],
+  "Side Bars": [
+    { "id": "2007:23", "name": "Sidebar / Nav Item", "n": 3, "props": { "State": ["Default", "Hover", "Active"] } },
+    { "id": "2007:24", "name": "Sidebar / Section Header" }, { "id": "2008:2", "name": "Sidebar / Layout" }
+  ],
+  "Spinners": [{ "id": "2002:29", "name": "Spinner", "n": 9, "props": { "Size": ["sm", "md", "lg"], "Color": ["Primary", "Neutral", "White"] } }],
+  "Tooltips": [{ "id": "2006:22", "name": "Tooltip", "n": 4, "props": { "Position": ["Top", "Bottom", "Left", "Right"] } }],
+  "Toasts": [{ "id": "2005:97", "name": "Toast", "n": 10, "props": { "Type": ["Success", "Warning", "Error", "Info", "General"], "Dismissible": ["false", "true"] } }],
+  "Tables": [
+    { "id": "591:9580", "name": "Components/Table-Cell/Checkbox", "n": 12, "props": { "Size": ["medium", "small", "large"], "Checked": ["true", "false"], "Fixed": ["true", "false"] } },
+    { "id": "591:9611", "name": "Components/Table-Cell/Action", "n": 24, "props": { "Size": ["large", "medium", "small"], "Separator": ["true", "false"], "Items": ["1", "2", "3", "3+"] } },
+    { "id": "591:12080", "name": "Checkbox-Input (table copy)", "n": 6 },
+    { "id": "631:24821", "name": "table.toolbar", "n": 2, "props": { "Show Toggle": "BOOLEAN=true", "Show ¹ Icon": "BOOLEAN=true", "Show ² Icon": "BOOLEAN=true", "Show ³ Icon": "BOOLEAN=true", "Show Title": "BOOLEAN=true", "Show Search": "BOOLEAN=true", "Size": ["large", "medium"] } },
+    { "id": "636:26142", "name": "table.info", "n": 7, "props": { "Show 1st Icon": "BOOLEAN=true", "Show 2nd Icon": "BOOLEAN=true", "Show 3rd Icon": "BOOLEAN=true", "Show Status": "BOOLEAN=false", "State": ["Title", "Link", "Icons", "Text", "Checkbox"], "Type": ["Body", "Header", "SubBody"] } },
+    { "id": "725:2454", "name": "status.indicator", "n": 3, "props": { "Status": ["error", "success", "warning"] } },
+    { "id": "638:26533", "name": "table.content" }
+  ],
+  "Logo": [
+    { "id": "54:1670", "name": "Logo/Zenika", "n": 29, "props": { "Size": ["sm", "xs", "lg", "xl", "Default"], "Mode": ["Default", "Light", "Dark"], "Text": ["True", "False"] } },
+    { "id": "308:18123", "name": "Logo Zenika Horizontal_Noir 1", "n": 2, "props": { "Size": ["Medium", "Small"] } },
+    { "id": "1684:2423", "name": "Zenika-Trainer", "n": 8, "props": { "Style": ["4", "1", "2", "3"], "Dark": ["Yes", "No"], "Icon": ["Left", "Right", "Top", "Center"] } },
+    { "id": "1951:13", "name": "Zenika x Google" }
+  ],
+  "Iconography": {
+    "Icon Shapes": { "id": "60:146", "n": 216, "props": { "Size": ["xxs", "xs", "default", "lg", "xl", "xxl"], "Color": ["White", "Dark", "Blue", "Red", "Gray", "Purple", "Green", "Yellow", "Teal"], "Type": ["Circle", "Square"], "Dark mode": ["False", "True"] } },
+    "$iconSetProps": { "Filled": ["Outlined", "Solid"], "Size": ["Micro", "Mini", "Default", "Large"], "Highlight": ["False", "True"], "Highlighted": ["None", "1", "2"] },
+    "$iconSetNote": "Heroicons-based. Each icon is a component set of 9 variants with the props above. Saved as SVG in docs/figma/icons/.",
+    "icons": { "hand-thumb-up": "425:2055", "chart-pie": "425:2299", "lock-closed": "425:2409", "chevron-down": "425:2531", "hashtag": "425:2172", "ellipsis-vertical": "425:2309", "arrows-pointing-in": "425:2421", "chevron-left": "425:2541", "cog-8-tooth": "425:2199", "no-symbol": "425:2319", "arrows-pointing-out": "425:2431", "chevron-right": "425:2551", "heart": "425:2209", "user": "425:2329", "cake": "425:2441", "chevron-up": "425:2561", "home-modern": "425:2219", "user-circle": "425:2339", "at-symbol": "425:2451", "plus-circle": "425:2571", "bell": "425:2229", "bars-4": "425:2349", "chart-bar": "425:2461", "x-circle": "425:2581", "share": "425:2239", "chat-bubble-left-right": "425:2359", "minus-circle": "425:2471", "circle-stack": "425:2591", "bell-alert": "425:2249", "eye": "425:2369", "ticket": "425:2481", "x-mark": "425:2601", "information-circle": "425:2259", "eye-slash": "425:2379", "trash": "425:2491", "gift": "425:2611", "links": "425:2269", "check-circle": "425:2389", "user-group": "425:2501", "gift-top": "425:2621", "calendar-days": "425:2279", "check-badge": "425:2399", "building-storefront": "425:2511", "question-mark-circle": "425:2631", "crown-vip": "425:2289", "folder-open": "425:2651", "presentation-chart-line": "425:2521", "wallet": "425:2641", "magnifying-glass": "466:909", "exit-sign": "550:4639", "receipt-refund": "574:2911", "trucks": "574:2921", "light-blub": "574:3000", "megaphone": "574:2970", "backspace": "574:2950", "cog": "574:2931", "paper-plane": "574:3010", "namecard": "574:2980", "pencil": "574:2960", "trophy": "574:3020", "bookmark-square": "574:2990", "exclamation-circle": "665:3278", "exclamation-triangle": "665:3290", "star": "696:1649", "table-cells": "696:1659", "cube": "696:1669", "server": "696:1679", "square-plus": "696:1689", "rectangle-group": "697:1699", "trophy (2)": "697:1709" },
+    "socialIcons": ["Facebook", "Twitter", "Instagram", "LinkedIn", "Google", "YouTube", "Apple", "Snapchat", "Pinterest", "Medium", "Github", "Figma", "Dribbble", "Reddit", "Discord", "TikTok", "Tumblr", "Telegram", "Clubhouse", "Signal", "Spotify", "VK"],
+    "socialIconsNote": "Each in '- Original' and '- Dark' variants (standalone components, ids 60:581..60:729). Also: euro, bitcoin, FontAwesome/google play, and mono facebook/google/github/dribbble/linkedin/dropbox/youtube/twitter/stackoverflow/discord (60:1692..60:1710)."
+  }
+}

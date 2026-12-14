@@ -1,0 +1,29 @@
+{
+  "$figma": { "set": "Input Field", "id": "442:2140", "variants": 18, "page": "---- Forms" },
+  "$legend": "hex{bound variable}. Many variables are from _deprecated collections.",
+  "props": { "State": ["Default", "Selected", "Error", "Success", "Disabled"], "Type": ["Primary", "Secondary"], "Size": ["Small", "Default", "Large"], "Show label": "BOOLEAN", "Label": "TEXT", "Show.headlabel": "BOOLEAN", "head.label": "TEXT", "＊ Asterisk": "BOOLEAN", "Input Text": "BOOLEAN", "🪄 Input Text": "TEXT", "<- Icon": "BOOLEAN + INSTANCE_SWAP", "-> Icon": "BOOLEAN + INSTANCE_SWAP", "Hint": "BOOLEAN", "✎ Hint": "TEXT" },
+  "$note": "Secondary type only has State=Default. Disabled has no Success/Error for Secondary.",
+  "anatomy": {
+    "root": "vertical, gap 8 {Input Field/V-Padding}",
+    "heading.label": { "layout": "horizontal gap 8", "label": "#758195{Greyscale/Text/Caption}, Open Sans/body.md/bold (Small: body.sm/bold)", "asterisk": "'*' #ed4337{text/error}, Open Sans/body.md/bold" },
+    "content (the box)": { "layout": "horizontal gap 16 {Input Field/Spacing}", "children": ["leading icon 24x24 (hand-thumb-up placeholder)", "text column: floating label + input text", "trailing icon 24x24 (x-mark)"] },
+    "inner label": "Open Sans/body.md/regular (Small: body.sm/regular)",
+    "input text": "Open Sans/heading.xs/regular (Small: body.md/regular)",
+    "hint text": "Open Sans/footnote/uppercase.font-bold, #758195{Greyscale/Text/Caption}"
+  },
+  "sizes": {
+    "Small":   { "width": 304, "boxHeight": 52, "padding": "4 16 {spacing/2xs, Input Field/H-Padding}", "radius": "4 {Radius/xxs} (Disabled Small uses 8)" },
+    "Default": { "width": 360, "boxHeight": 64, "padding": "8 16 {Input Field/V-Padding, H-Padding}", "radius": "8 {Input Field/Radius}" },
+    "Large":   { "width": 502, "boxHeight": 64, "padding": "8 16", "radius": "8 {Input Field/Radius}" }
+  },
+  "states (Type=Primary)": {
+    "Default":  { "bg": "#f9f9f9{surface/primary}", "border": "1px #758195{Greyscale/Border/Default}", "innerLabel": "#292f37{text/body}", "inputText": "#292f37{text/body}", "hint": "#758195{Greyscale/Text/Caption}" },
+    "Selected": { "bg": "#e9f2ff{surface/information}", "border": "1px #292f37{Greyscale/Border/Darker}", "innerLabel": "#292f37{text/body}", "inputText": "#292f37{text/body}", "hint": "#758195" },
+    "Error":    { "bg": "#ffedea{error-lighter}", "border": "1px #ed4337{border/error}", "innerLabel": "#af2a1a{error-dark}", "inputText": "#292f37{text/body}", "hint": "#ed4337{text/error}" },
+    "Success":  { "bg": "#dffcf1{surface/success}", "border": "1px #22a06b{border/success}", "innerLabel": "#22a06b{success}", "inputText": "#292f37{text/body}", "hint": "#22a06b{text/success}" },
+    "Disabled": { "bg": "#f9f9f9{Greyscale/Surface/Subtle}", "border": "none", "innerLabel": "#758195{border/disabled}", "inputText": "#758195{Greyscale/Text/Caption}", "hint": "#758195" }
+  },
+  "states (Type=Secondary)": {
+    "Default": { "bg": "#c71e5b{surface/action-1}", "border": "none", "innerLabel": "#f9f9f9{surface/primary}", "inputText": "#f9f9f9{surface/primary}", "hint": "#758195" }
+  }
+}
