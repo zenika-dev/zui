@@ -1,0 +1,44 @@
+{
+  "Alert": {
+    "$figma": { "id": "670:2093", "page": "---- Alerts" },
+    "props": { "State": ["warning", "error", "success", "info", "general"], "Show Title": "BOOLEAN=true" },
+    "feedback states (warning/error/success/info)": {
+      "size": "664 wide, hugs height",
+      "layout": "vertical, gap 4 {spacing/2xs}, padding 8 16 {spacing/xs, spacing/sm}",
+      "radius": 2,
+      "border": "1px inside",
+      "title row": "horizontal gap 10, center: [icon 24x24 (2px padding, 20x20 glyph)] [title text, fills] [close: x-circle Outlined Large 32x32]",
+      "title": "Open Sans/heading.xs/semibold, #101010{Greyscale/Text/Title}",
+      "description": "Open Sans/body.sm/regular, #758195{Greyscale/Text/Caption}, left padding 36 (aligned under title text)",
+      "colors": {
+        "warning": { "bg": "#fff3ce{warning-lighter}", "border": "#ffa54b{warning-light}", "icon": "#ffa54b{warning-light}" },
+        "info":    { "bg": "#e9f2ff{information-lighter}", "border": "#549dfc{information-light}", "icon": "#1d7afc{information}" },
+        "error":   { "bg": "#ffedea{error-lighter}", "border": "#fa7463{error-light}", "icon": "#ed4337{error}" },
+        "success": { "bg": "#dffcf1{success-lighter}", "border": "#22a06b{green/500}", "icon": "#46ce9a{success-light}" }
+      }
+    },
+    "general": {
+      "layout": "horizontal, space-between, padding 16, radius 8 (external 'rounded-lg')",
+      "bg": "#f9f9f9{grey/50}", "border": "1px #dddddd{grey/200}", "shadow": "external 'shadow-sm' style",
+      "left": "vertical gap 8: Logo/Zenika (sm, Default, Text=True) 105x32 + text Open Sans/body.sm/regular #758195{grey/500}",
+      "right": "horizontal gap 12: small Button (external lib: Color=Primary Size=xs; 86x32, padding 8 12, radius 8, bg #c71e5b) + x-circle 32x32"
+    }
+  },
+  "Checkbox-Input": {
+    "$figma": { "id": "308:18039", "page": "---- Checkbox", "note": "NO variable bindings; raw hex. Brand pink here is #cb1f5d (close to maroon/500 #c71e5b)." },
+    "size": "16x16, radius 2, border 1px inside",
+    "unchecked": { "bg": "#ffffff", "border": "#d9d9d9" },
+    "hover (unchecked)": { "bg": "#ffffff", "border": "#cb1f5d" },
+    "checked": { "bg": "#cb1f5d", "check": "#ffffff vector 11x8" },
+    "indeterminate": { "bg": "#ffffff", "border": "#d9d9d9", "mark": "8x8 square #cb1f5d centered" },
+    "disabled unchecked": { "bg": "#f5f5f5", "border": "#d9d9d9" },
+    "disabled checked": { "bg": "#f5f5f5", "border": "#d9d9d9", "check": "#000000 @25%" }
+  },
+  "Search": {
+    "$figma": { "id": "654:3221", "page": "Input" },
+    "props": { "Size": ["small", "medium"], "Show text": "BOOLEAN", "Show Icon": "BOOLEAN" },
+    "bg": "#ffffff", "radius": "4 {Radius/xxs}", "placeholder": "'input search text', #000000 @25%",
+    "small":  { "size": "263x30", "padding": "4 8 {spacing/2xs, spacing/xs}", "gap": 12, "text": "Open Sans/body.sm/regular", "icon": "magnifying-glass 20x20 (trailing)" },
+    "medium": { "size": "295x42", "padding": "8 16 {spacing/xs, spacing/sm}", "gap": "24 {spacing/md}", "text": "Open Sans/body.md/regular", "icon": "magnifying-glass 24x24 (trailing)" }
+  }
+}

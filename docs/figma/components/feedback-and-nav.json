@@ -1,0 +1,58 @@
+{
+  "$note": "These components (ids 2002-2008, the newest in the file) use HARD-CODED hex values (Tailwind gray/green/amber/red/blue palette), no variables, no text styles. Map them to Semantic tokens when building.",
+  "Spinner": {
+    "$figma": { "id": "2002:29" },
+    "props": { "Size": ["sm", "md", "lg"], "Color": ["Primary", "Neutral", "White"] },
+    "sizes": { "sm": { "box": 20, "ring": 16, "stroke": 2 }, "md": { "box": 32, "ring": 26, "stroke": 3 }, "lg": { "box": 48, "ring": 40, "stroke": 4.5 } },
+    "track": "#d1d5db full circle", "arc": { "Primary": "#c71e5b", "Neutral": "#6b7280", "White": "#ffffff" }
+  },
+  "Progress Bar": {
+    "$figma": { "id": "2004:26 (sizes), 2004:35 (colors)" },
+    "width": 240,
+    "sizes": { "sm": { "height": 4, "radius": 2 }, "md": { "height": 8, "radius": 4 }, "lg": { "height": 12, "radius": 6 } },
+    "colors": {
+      "Default": { "track": "#fce7ef", "fill": "#c71e5b" },
+      "Success": { "track": "#dcfce7", "fill": "#16a34a" },
+      "Warning": { "track": "#fef3c7", "fill": "#d97706" },
+      "Error":   { "track": "#fee2e2", "fill": "#dc2626" }
+    }
+  },
+  "Tooltip": {
+    "$figma": { "id": "2006:22" },
+    "props": { "Position": ["Top", "Bottom", "Left", "Right"] },
+    "bubble": { "padding": "8 12", "radius": 6, "bg": "#1f2937", "text": "#f9fafb, Open Sans Regular 13" },
+    "arrow": "10x6 triangle (6x10 for Left/Right), #1f2937, no gap to bubble"
+  },
+  "Toast": {
+    "$figma": { "id": "2005:97" },
+    "props": { "Type": ["Success", "Warning", "Error", "Info", "General"], "Dismissible": ["false", "true"] },
+    "container": { "layout": "horizontal", "radius": 8, "bg": "#ffffff", "border": "1px #e5e7eb", "width": "~304-338" },
+    "anatomy": [
+      "Accent bar 4px wide, left edge (color per type)",
+      "Icon column padding 20 16: circle (radius 999, 28 tall) with glyph, Open Sans SemiBold 13",
+      "Content vertical gap 4, padding 16 16 16 0 (dismissible: 16 8 16 0): title Open Sans SemiBold 14 #111827, message Open Sans Regular 13 #6b7280",
+      "Dismiss (if dismissible): padding 20 12, close button radius 4 bg #f3f4f6, '✕' Open Sans Regular 11 #6b7280"
+    ],
+    "types": {
+      "Success": { "accent": "#16a34a", "iconBg": "#dcfce7", "glyph": "✓", "title": "Success" },
+      "Warning": { "accent": "#d97706", "iconBg": "#fef3c7", "glyph": "!", "title": "Warning" },
+      "Error":   { "accent": "#dc2626", "iconBg": "#fee2e2", "glyph": "✕", "title": "Error" },
+      "Info":    { "accent": "#2563eb", "iconBg": "#dbeafe", "glyph": "i", "title": "Information" },
+      "General": { "accent": "#9ca3af", "iconBg": "#f3f4f6", "glyph": "●", "glyphColor": "#374151", "title": "Notification" }
+    }
+  },
+  "Sidebar": {
+    "Nav Item": {
+      "$figma": { "id": "2007:23" },
+      "size": "240x44, radius 6, horizontal",
+      "anatomy": "ActiveBar 3px wide | icon wrap padding 0 8 0 12 (icon tile radius 4, 8px dot) | label padding-right 16",
+      "states": {
+        "Default": { "bg": "#ffffff", "activeBar": "transparent", "icon": "#6b7280 (tile #6b7280@15%)", "label": "#374151 Open Sans Regular 14" },
+        "Hover":   { "bg": "#fdf2f6", "activeBar": "transparent", "icon": "#c71e5b (tile @15%)", "label": "#c71e5b Open Sans Regular 14" },
+        "Active":  { "bg": "#fde8ef", "activeBar": "#c71e5b", "icon": "#c71e5b (tile @15%)", "label": "#c71e5b Open Sans SemiBold 14" }
+      }
+    },
+    "Section Header": { "$figma": { "id": "2007:24" }, "size": "240x32, padding 0 16", "text": "'SECTION' Open Sans SemiBold 11 #9ca3af (uppercase)" },
+    "Layout": { "$figma": { "id": "2008:2" }, "note": "see screenshots/sidebar.png" }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$figma": { "set": "Button", "id": "434:5113", "variants": 288, "page": "---- Buttons" },
+  "$legend": "fill/stroke/text values are 'hex{bound variable}'. Variables in braces like {white}, {border/primary}, {text/body}, {Greyscale/*} are from the _deprecated collections (see figma-tokens.json > deprecatedVariables).",
+  "props": { "Text": "BOOLEAN=true", "Type": ["Primary", "Secondary"], "Size": ["S", "M", "L", "XL"], "State": ["Default", "Hover", "Focused", "Disabled"], "Pill": ["False", "True"], "Icon": ["None", "Left", "Right", "Only"], "Hyperlink": ["False", "True"] },
+  "$sizeTokenNote": "Padding/gap/icon size bind to the 'Button Tokens x4' collection (modes small/medium/large/long). Figma Size S->small, M->medium, L->large, XL->long.",
+  "layout": "horizontal auto-layout, center/center",
+  "sizes": {
+    "S":  { "height": 32, "paddingY": 8,  "paddingX": 20,  "gap": 8,  "iconSize": 16, "iconOnlyPadding": 12, "textStyle": "Open Sans/body.sm/bold" },
+    "M":  { "height": 48, "paddingY": 12, "paddingX": 24,  "gap": 16, "iconSize": 24, "iconOnlyPadding": 16, "iconOnlySize": "56x56", "textStyle": "Open Sans/body.md/bold" },
+    "L":  { "height": 56, "paddingY": 16, "paddingX": 32,  "gap": 24, "iconSize": 32, "iconOnlyPadding": 24, "iconOnlySize": "56x56", "textStyle": "Open Sans/heading.sm/semibold" },
+    "XL": { "height": 56, "paddingY": 12, "paddingX": 128, "gap": 24, "iconSize": 32, "iconOnly": "keeps 128px H padding (288 wide)", "textStyle": "Open Sans/heading.sm/semibold" }
+  },
+  "radius": { "Pill=False": "8 {Radius/xs}  (NOTE: Button Tokens 'Radius' variable is 12/16/20/888 but components bind Radius/xs = 8)", "Pill=True": "888 {Radius/full}" },
+  "Type=Primary (Hyperlink=False)": {
+    "Default":  { "bg": "#f9f9f9{white}", "border": "1px inside #a4afbf{border/primary}", "text": "#292f37{text/body}" },
+    "Hover":    { "bg": "#f9f9f9{Greyscale/Surface/Subtle}", "border": "1px inside #a4afbf{border/primary}", "text": "#292f37{text/body}", "shadow": "Drop Shadows/shadow.xs" },
+    "Focused":  { "bg": "#c71e5b{maroon/500}", "border": "none", "text": "#f9f9f9{white}" },
+    "Disabled": { "bg": "#dddddd{Greyscale/Surface/Default}", "border": "none", "text": "#292f37{text/body}" }
+  },
+  "Type=Secondary (Hyperlink=False)": "144 variants exist (names use 'Hyperlink = False' with spaces). Not dumped in detail; see screenshots/button.png.",
+  "Hyperlink=True (link button, no bg/border)": {
+    "textStyle": "Open Sans/body.md/link + UNDERLINE",
+    "Primary":   { "Default": "#28225e{indigo/700}", "Hover": "#42389d{indigo/500}", "Focused": "#28225e{indigo/700}", "Disabled": "text #758195{Greyscale/Border/Default}, bg #dddddd{Greyscale/Surface/Disabled}" },
+    "Secondary": { "Default": "#c71e5b{primary}", "Hover": "#a1104a{primary-dark}", "Focused": "#a1104a{primary-dark}", "Disabled": "#758195{border/disabled}" }
+  },
+  "icon": "instance of 'hand-thumb-up' (Outlined, Default) as placeholder; width/height bound to 'Icon Size'. Icon=Right puts icon after text."
+}
